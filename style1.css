@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    text-align: center;
+    padding-top: 2rem;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #2c3e50;
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #34495e;
+}
+
+button {
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 12px 24px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#styleDay-btn {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+#styleNight-btn {
+    background-color: #34495e;
+    color: #ffffff;
+}
